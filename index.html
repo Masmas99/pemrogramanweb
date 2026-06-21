@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO Meta Tags untuk Bonus Nilai -->
+    <title>NeoApp — Aplikasi Mobile Masa Depan Anda</title>
+    <meta name="description"
+        content="Landing page aplikasi mobile modern dengan performa tinggi dan desain Neo-Brutalism yang interaktif.">
+    <meta name="keywords" content="aplikasi mobile, tech startup, neo-brutalism, landing page">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="NeoApp — Aplikasi Mobile Masa Depan">
+    <meta property="og:description"
+        content="Solusi digital terbaik untuk produktivitas harian Anda dalam satu aplikasi genggam.">
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..0,800;1,300..0,800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="loader" class="loader-wrapper grid-bg">
+        <div class="loader-box">
+            <div class="loader-badge">SYSTEM_INITIALIZATION</div>
+    
+            <h1 class="loader-title">∞ NEO_APP //</h1>
+    
+            <div class="loader-progress-container">
+                <div id="loader-bar" class="loader-bar"></div>
+            </div>
+    
+            <div class="loader-meta">
+                <span class="status-text">[ STATUS: LOADING_ASSETS ]</span>
+                <span id="loader-number" class="loader-number">00%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fitur Tambahan: Dark Mode Toggle -->
+    <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌓</button>
+
+    <!-- 1. Header / Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">∞</span> NeoApp
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#products" class="nav-link">Pricing</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="#contact" class="btn btn-sm">Download Now</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero-section grid-bg">
+        <!-- Dekorasi Sparkles Neo-Brutalism -->
+        <div class="sparkle sparkle-1">✦</div>
+        <div class="sparkle sparkle-2">✦</div>
+        <div class="dot-matrix"></div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">MOBILE APP OF THE YEAR</span>
+                <h1 class="hero-title">Solusi Digital Terbaik Untuk Bisnis Anda</h1>
+                <p class="hero-subtitle">Kelola seluruh produktivitas, manajemen tugas, dan tim Anda dalam satu aplikasi
+                    mobile yang kencang, aman, dan berdesain radikal.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Daftar Sekarang</a>
+                    <a href="#about" class="btn btn-secondary">Hubungi Kami</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <!-- Taruh gambar mockup hp kamu di folder images/ mockup.png -->
+                <img src="images/mockup.png" alt="NeoApp Mobile Mockup" class="hero-img" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang NeoApp</h2>
+                <p class="section-desc">Mendobrak batas aplikasi mobile konvensional dengan kecepatan performa mutakhir.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card text-center">
+                    <div class="about-icon">🎯</div>
+                    <h3>Visi & Misi</h3>
+                    <p>Menjadi platform aplikasi mobile nomor satu yang mengutamakan keterbukaan data, estetika premium,
+                        dan aksesibilitas tanpa batas bagi pengguna di seluruh dunia.</p>
+                </div>
+                <div class="about-card text-center">
+                    <div class="about-icon">⚡</div>
+                    <h3>Keunggulan Kami</h3>
+                    <p>Dibangun menggunakan arsitektur termodern untuk menghasilkan performa super instan, konsumsi
+                        baterai minimal, dan visual antarmuka yang sangat memanjakan mata.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Features Section -->
+    <section id="features" class="features-section grid-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Fitur Unggulan</h2>
+                <p class="section-desc">Semua yang Anda butuhkan untuk produktivitas tanpa batas.</p>
+            </div>
+            <div class="features-grid">
+                <!-- Fitur 1 -->
+                <div class="feature-card">
+                    <div class="feature-num">01</div>
+                    <h3>Proses Instan</h3>
+                    <p>Aplikasi berjalan secara real-time dengan latensi nol. Transisi halaman secepat kedipan mata.</p>
+                </div>
+                <!-- Fitur 2 -->
+                <div class="feature-card">
+                    <div class="feature-num">02</div>
+                    <h3>Data Terenkripsi</h3>
+                    <p>Keamanan end-to-end kelas militer yang menjamin semua aset data dan privasi Anda terkunci rapat.
+                    </p>
+                </div>
+                <!-- Fitur 3 -->
+                <div class="feature-card">
+                    <div class="feature-num">03</div>
+                    <h3>User Friendly</h3>
+                    <p>Antarmuka radikal namun tetap intuitif dan mudah dipelajari oleh siapa saja dalam hitungan menit.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Services / Product Section -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pilihan Paket Layanan</h2>
+                <p class="section-desc">Pilih paket terbaik yang sesuai dengan skala kebutuhan bisnis atau personal
+                    Anda.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Item 1 -->
+                <div class="product-card">
+                    <span class="product-tag">STARTER</span>
+                    <h3>Neo Free</h3>
+                    <div class="product-price">Rp 0 <span>/ bln</span></div>
+                    <p class="product-desc">Cocok untuk uji coba fitur dasar aplikasi secara mandiri.</p>
+                    <ul class="product-features">
+                        <li>Akses Fitur Dasar</li>
+                        <li>Penyimpanan Kustom 1 GB</li>
+                        <li>Dukungan Komunitas</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-full">Mulai Gratis</a>
+                </div>
+                <!-- Item 2 (Popular) -->
+                <div class="product-card popular">
+                    <span class="product-tag high">POPULAR</span>
+                    <h3>Neo Pro</h3>
+                    <div class="product-price">Rp 49.000 <span>/ bln</span></div>
+                    <p class="product-desc">Pilihan terbaik untuk profesional dan pelaku startup teknologi.</p>
+                    <ul class="product-features">
+                        <li>Semua Fitur Starter</li>
+                        <li>Penyimpanan Cloud 50 GB</li>
+                        <li>Prioritas Enkripsi Data</li>
+                        <li>Dukungan CS 24/7</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary btn-full">Pilih Paket Pro</a>
+                </div>
+                <!-- Item 3 -->
+                <div class="product-card">
+                    <span class="product-tag">ENTERPRISE</span>
+                    <h3>Neo Team</h3>
+                    <div class="product-price">Rp 149.000 <span>/ bln</span></div>
+                    <p class="product-desc">Solusi integrasi penuh untuk kolaborasi tim skala besar.</p>
+                    <ul class="product-features">
+                        <li>Semua Fitur Pro</li>
+                        <li>Penyimpanan Unlimited</li>
+                        <li>Akses Multi-Device Serentak</li>
+                        <li>Dedicated Account Manager</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-full">Hubungi Kami</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Testimonial Section -->
+    <section id="testimonials" class="testimonials-section grid-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Apa Kata Mereka?</h2>
+                <p class="section-desc">Testimoni nyata dari para pengguna setia aplikasi NeoApp.</p>
+            </div>
+            <div class="testimonials-grid">
+                <!-- Testi 1 -->
+                <div class="testimonial-card">
+                    <div class="testi-rating">★★★★★</div>
+                    <p class="testi-text">"Desain Neo-Brutalism di aplikasi ini bener-bener keren dan beda dari yang
+                        lain! Responsnya cepet banget tanpa lag sama sekali."</p>
+                    <div class="testi-user">
+                        <!-- Taruh foto di folder images/ user1.jpg -->
+                        <img src="images/user1.jpg" alt="User 1" class="testi-avatar" loading="lazy">
+                        <div>
+                            <h4>Alex Romano</h4>
+                            <span>UI/UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testi 2 -->
+                <div class="testimonial-card">
+                    <div class="testi-rating">★★★★★</div>
+                    <p class="testi-text">"Sistem keamanannya terbukti solid. Sejak migrasi manajemen tugas startup kami
+                        ke NeoApp, koordinasi tim jadi jauh lebih instan."</p>
+                    <div class="testi-user">
+                        <!-- Taruh foto di folder images/ user2.jpg -->
+                        <img src="images/user2.jpg" alt="User 2" class="testi-avatar" loading="lazy">
+                        <div>
+                            <h4>Siti Rahma</h4>
+                            <span>Tech Founder</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testi 3 -->
+                <div class="testimonial-card">
+                    <div class="testi-rating">★★★★☆</div>
+                    <p class="testi-text">"Fitur kustomisasi tampilannya asik banget, sangat merepresentasikan gaya anak
+                        muda zaman sekarang yang bosen sama layout kaku konvensional."</p>
+                    <div class="testi-user">
+                        <!-- Taruh foto di folder images/ user3.jpg -->
+                        <img src="images/user3.jpg" alt="User 3" class="testi-avatar" loading="lazy">
+                        <div>
+                            <h4>Budi Santoso</h4>
+                            <span>Mobile Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Gallery Section (Menggunakan Grid Layout Responsif) -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galeri Antarmuka</h2>
+                <p class="section-desc">Intip cuplikan keindahan desain UI/UX aplikasi mobile kami.</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Taruh 6 foto screenshot aplikasi/aset di folder images/ gal1.jpg s.d gal6.jpg -->
+                <div class="gallery-item"><img src="images/gal1.jpg" alt="UI Screenshot 1" loading="lazy"></div>
+                <div class="gallery-item"><img src="images/gal2.jpg" alt="UI Screenshot 2" loading="lazy"></div>
+                <div class="gallery-item"><img src="images/gal3.jpg" alt="UI Screenshot 3" loading="lazy"></div>
+                <div class="gallery-item"><img src="images/gal4.jpg" alt="UI Screenshot 4" loading="lazy"></div>
+                <div class="gallery-item"><img src="images/gal5.jpg" alt="UI Screenshot 5" loading="lazy"></div>
+                <div class="gallery-item"><img src="images/gal6.jpg" alt="UI Screenshot 6" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Tambahan: FAQ Accordion -->
+    <section class="faq-section grid-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Pertanyaan Umum (FAQ)</h2>
+            </div>
+            <div class="faq-wrapper">
+                <div class="faq-item">
+                    <button class="faq-question">Apakah NeoApp tersedia untuk Android dan iOS? <span>+</span></button>
+                    <div class="faq-answer">
+                        <p>Ya, NeoApp dapat diunduh secara resmi melalui Google Play Store untuk pengguna Android dan
+                            Apple App Store untuk pengguna iOS.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Bagaimana cara mengklaim jaminan enkripsi data? <span>+</span></button>
+                    <div class="faq-answer">
+                        <p>Secara default, seluruh data yang masuk ke server NeoApp langsung dienkripsi menggunakan
+                            protokol AES-256 tingkat tinggi tanpa biaya tambahan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Siap Memulai Perubahan?</h2>
+                    <p>Kirimkan pesan, kritik, atau pertanyaan kepada tim analis dan teknis kami. Kami akan merespons
+                        pesan Anda kurang dari 24 jam.</p>
+                    <div class="contact-details">
+                        <p>📍 <strong>Alamat:</strong> Gedung Neo Tech Lt. 5, Jakarta, Indonesia</p>
+                        <p>📧 <strong>Email:</strong> masasmasmas88@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <!-- Form Validasi JS -->
+                    <form id="contactForm" novalidate>
+                        <div id="formFeedback" class="form-feedback"></div>
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" placeholder="Masukkan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" placeholder="nama@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan Anda</label>
+                            <textarea id="message" rows="4" placeholder="Tulis pesan lengkap di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Kirim Pesan Masukan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">∞ NeoApp</a>
+                <p>Mendobrak batas kenyamanan aplikasi digital modern lewat visual brutalist premium.</p>
+            </div>
+            <div class="footer-socials">
+                <h4>Ikuti Sosial Media Kami</h4>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/feaf.v/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.instagram.com/feaf.v/" target="_blank" rel="noopener">Twitter / X</a>
+                    <a href="https://www.instagram.com/feaf.v/" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 NeoApp. Hak Cipta Dilindungi. Tugas Final Project Perancangan Web.</p>
+        </div>
+    </footer>
+
+    <!-- Fitur Tambahan: Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
